@@ -20,7 +20,7 @@ def apply_discount(price, percent):
 
 
 
-def add_tax(price, rate=0.2):
+def add_tax(price, rate=0.09):
     return price * (1 + rate)
 
 def search_by_name(products, text):
