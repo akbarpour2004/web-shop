@@ -2,4 +2,4 @@
 This project supports product discounts and taxes.Testing detached HEAD
 Documentation update
 
-Final main update
+Final main updateRun tests with: python -m pytest -q
